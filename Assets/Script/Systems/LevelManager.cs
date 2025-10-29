@@ -39,7 +39,7 @@ public class LevelManager : MonoBehaviour
         {0,0,0,0,0,0,5,0,0,0,4,0,0,0},
     };
 
-    void Start()
+    public void Start()
     {
         if (grid == null) grid = FindObjectOfType<GridMap>();
         // Delete manual layout
@@ -52,7 +52,7 @@ public class LevelManager : MonoBehaviour
         Generate();
     }
 
-    void Generate()
+    private void Generate()
     {
         if (proceduralRoot == null) return;
 
@@ -95,7 +95,7 @@ public class LevelManager : MonoBehaviour
         }
     }
 
-    int SampleMirrored(int x, int y)
+    private int SampleMirrored(int x, int y)
     {
         int qW = demoMap.GetLength(1);
         int qH = demoMap.GetLength(0);
@@ -104,7 +104,7 @@ public class LevelManager : MonoBehaviour
         return demoMap[my, mx];
     }
 
-    GameObject PickPrefab(int val)
+    private GameObject PickPrefab(int val)
     {
         switch (val)
         {
