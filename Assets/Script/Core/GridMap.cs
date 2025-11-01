@@ -25,7 +25,7 @@ public class GridMap : MonoBehaviour
 
     public bool IsWalkable(Vector2Int g)
     {
-        if (walkable == null) return false;
+        if (walkable == null) return true;
         if (g.x < 0 || g.y < 0 || g.x >= width || g.y >= height) return false;
         return walkable[g.x, g.y];
     }

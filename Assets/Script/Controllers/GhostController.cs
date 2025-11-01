@@ -34,7 +34,7 @@ public class GhostController : MonoBehaviour
 
     void Start()
     {
-        if (grid == null) grid = FindObjectOfType<GridMap>();
+        if (grid == null) grid = FindFirstObjectByType<GridMap>();
         if (player == null) player = GameObject.FindGameObjectWithTag("Player")?.transform;
 
         _gridPos = grid.WorldToGrid(transform.position);

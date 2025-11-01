@@ -103,12 +103,12 @@ TextureImporter:
       name: "\U0001F573\uFE0F_0"
       rect:
         serializedVersion: 2
-        x: 6
-        y: 26
-        width: 228
-        height: 126
+        x: 0
+        y: 0
+        width: 240
+        height: 240
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
       physicsShape: []
@@ -123,14 +123,15 @@ TextureImporter:
     outline: []
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: 9a26ebbdc28a44af899804ba5fdc9b45
     internalID: 0
     vertices: []
     indices: 
     edges: []
     weights: []
     secondaryTextures: []
-    nameFileIdTable: {}
+    nameFileIdTable:
+      "\U0001F573\uFE0F_0": -2943726659098804282
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

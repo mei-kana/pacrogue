@@ -75,7 +75,7 @@ TextureImporter:
   spriteMeshType: 1
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 100
+  spritePixelsToUnits: 256
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
@@ -127,10 +127,10 @@ TextureImporter:
       name: pac_walk_0
       rect:
         serializedVersion: 2
-        x: 15
-        y: 543
-        width: 210
-        height: 225
+        x: 0
+        y: 512
+        width: 256
+        height: 256
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -148,10 +148,10 @@ TextureImporter:
       name: pac_walk_1
       rect:
         serializedVersion: 2
-        x: 287
-        y: 727
-        width: 186
-        height: 41
+        x: 256
+        y: 512
+        width: 256
+        height: 256
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -169,10 +169,10 @@ TextureImporter:
       name: pac_walk_2
       rect:
         serializedVersion: 2
-        x: 287
-        y: 543
-        width: 194
-        height: 194
+        x: 0
+        y: 256
+        width: 256
+        height: 256
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -190,10 +190,10 @@ TextureImporter:
       name: pac_walk_3
       rect:
         serializedVersion: 2
-        x: 31
-        y: 287
-        width: 194
-        height: 194
+        x: 256
+        y: 256
+        width: 256
+        height: 256
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -211,10 +211,10 @@ TextureImporter:
       name: pac_walk_4
       rect:
         serializedVersion: 2
-        x: 55
-        y: 471
-        width: 186
-        height: 42
+        x: 0
+        y: 0
+        width: 256
+        height: 256
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -232,10 +232,10 @@ TextureImporter:
       name: pac_walk_5
       rect:
         serializedVersion: 2
-        x: 287
-        y: 287
-        width: 194
-        height: 194
+        x: 256
+        y: 0
+        width: 256
+        height: 256
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -249,80 +249,23 @@ TextureImporter:
       indices: 
       edges: []
       weights: []
-    - serializedVersion: 2
-      name: pac_walk_6
-      rect:
-        serializedVersion: 2
-        x: 327
-        y: 471
-        width: 185
-        height: 42
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: bf3353b1f7a0b7570800000000000000
-      internalID: 8465371465606575099
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: pac_walk_7
-      rect:
-        serializedVersion: 2
-        x: 0
-        y: 31
-        width: 225
-        height: 226
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 41bf1062ea7f45450800000000000000
-      internalID: 6076754124563675924
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: pac_walk_8
-      rect:
-        serializedVersion: 2
-        x: 263
-        y: 31
-        width: 218
-        height: 226
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: b5cb3f485d90fb5d0800000000000000
-      internalID: -3044704010415915941
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
     outline: []
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: 5e97eb03825dee720800000000000000
     internalID: 0
     vertices: []
     indices: 
     edges: []
     weights: []
     secondaryTextures: []
-    nameFileIdTable: {}
+    nameFileIdTable:
+      pac_walk_0: 6970942677357815371
+      pac_walk_1: -3402323735887692871
+      pac_walk_2: -7003556928049976908
+      pac_walk_3: 1939410071688451979
+      pac_walk_4: 8993878830613545864
+      pac_walk_5: -3982827443383316684
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

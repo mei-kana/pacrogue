@@ -136,19 +136,19 @@ TextureImporter:
       name: ghost_walk_0
       rect:
         serializedVersion: 2
-        x: 15
-        y: 727
-        width: 170
-        height: 41
+        x: 0
+        y: 512
+        width: 256
+        height: 256
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: f427b0baa53b56680800000000000000
-      internalID: -8762400297981349297
+      spriteID: 5074fd34531e342caa5014dbf95cf47b
+      internalID: 478484201
       vertices: []
       indices: 
       edges: []
@@ -157,19 +157,19 @@ TextureImporter:
       name: ghost_walk_1
       rect:
         serializedVersion: 2
-        x: 287
-        y: 727
-        width: 170
-        height: 41
+        x: 256
+        y: 512
+        width: 256
+        height: 256
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 6e8c6c9c004dd7890800000000000000
-      internalID: -7458572308005336858
+      spriteID: 3476a22726d644165ab2c9f6b83a3faa
+      internalID: 788279327
       vertices: []
       indices: 
       edges: []
@@ -178,19 +178,19 @@ TextureImporter:
       name: ghost_walk_2
       rect:
         serializedVersion: 2
-        x: 23
-        y: 551
-        width: 210
-        height: 170
+        x: 0
+        y: 256
+        width: 256
+        height: 256
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 56eb23547d445ba50800000000000000
-      internalID: 6536206125567753829
+      spriteID: b58e04382036a42b9a41f734d8a9ebe5
+      internalID: -886376291
       vertices: []
       indices: 
       edges: []
@@ -199,19 +199,19 @@ TextureImporter:
       name: ghost_walk_3
       rect:
         serializedVersion: 2
-        x: 303
-        y: 551
-        width: 170
-        height: 170
+        x: 256
+        y: 256
+        width: 256
+        height: 256
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 3c1dbeb0812e292d0800000000000000
-      internalID: -3273305386237832765
+      spriteID: 9e79d11fe162c4b95861d87d649ea69a
+      internalID: -2104137724
       vertices: []
       indices: 
       edges: []
@@ -220,19 +220,19 @@ TextureImporter:
       name: ghost_walk_4
       rect:
         serializedVersion: 2
-        x: 47
-        y: 471
-        width: 170
-        height: 42
+        x: 0
+        y: 0
+        width: 256
+        height: 256
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 0257e0b2cb8092840800000000000000
-      internalID: 5199696849045189920
+      spriteID: 448018462d0d04a7ea8c23222e68b73f
+      internalID: -1746587358
       vertices: []
       indices: 
       edges: []
@@ -241,145 +241,19 @@ TextureImporter:
       name: ghost_walk_5
       rect:
         serializedVersion: 2
-        x: 319
-        y: 471
-        width: 170
-        height: 42
+        x: 256
+        y: 0
+        width: 256
+        height: 256
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 92cd55c7dcfe1d6a0800000000000000
-      internalID: -6426091527447651287
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: ghost_walk_6
-      rect:
-        serializedVersion: 2
-        x: 23
-        y: 295
-        width: 210
-        height: 170
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 739917d4ae90b9620800000000000000
-      internalID: 2781828096757700919
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: ghost_walk_7
-      rect:
-        serializedVersion: 2
-        x: 303
-        y: 295
-        width: 170
-        height: 170
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 08ee9b2f73ac73ca0800000000000000
-      internalID: -6037134433822577024
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: ghost_walk_8
-      rect:
-        serializedVersion: 2
-        x: 79
-        y: 215
-        width: 170
-        height: 42
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 91171c50b432ed5b0800000000000000
-      internalID: -5341793302888746727
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: ghost_walk_9
-      rect:
-        serializedVersion: 2
-        x: 255
-        y: 215
-        width: 170
-        height: 42
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: c983721b699bc2330800000000000000
-      internalID: 3687526251777964188
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: ghost_walk_10
-      rect:
-        serializedVersion: 2
-        x: 23
-        y: 39
-        width: 210
-        height: 170
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: ab5584f49f54117c0800000000000000
-      internalID: -4102420848478497350
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: ghost_walk_11
-      rect:
-        serializedVersion: 2
-        x: 303
-        y: 39
-        width: 170
-        height: 170
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: dc8b5b1ef3b90f4f0800000000000000
-      internalID: -796966435372549939
+      spriteID: 17232fc0080b84d059b92fa4a80a3ab4
+      internalID: 1519306390
       vertices: []
       indices: 
       edges: []
@@ -387,14 +261,20 @@ TextureImporter:
     outline: []
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: f314bd57151374266bf87a10f04b4194
     internalID: 0
     vertices: []
     indices: 
     edges: []
     weights: []
     secondaryTextures: []
-    nameFileIdTable: {}
+    nameFileIdTable:
+      ghost_walk_0: 478484201
+      ghost_walk_1: 788279327
+      ghost_walk_2: -886376291
+      ghost_walk_3: -2104137724
+      ghost_walk_4: -1746587358
+      ghost_walk_5: 1519306390
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

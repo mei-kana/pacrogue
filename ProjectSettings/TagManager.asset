@@ -3,7 +3,14 @@
 --- !u!78 &1
 TagManager:
   serializedVersion: 2
-  tags: []
+  tags:
+  - Ghost
+  - Teleporter
+  - Cherry
+  - PowerPellet
+  - Pellet
+  - HUD
+  - StartMenu
   layers:
   - Default
   - TransparentFX

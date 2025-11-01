@@ -119,18 +119,18 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 0
-        y: 543
-        width: 241
-        height: 225
+        y: 512
+        width: 256
+        height: 256
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: d14aa611102c35cd0800000000000000
-      internalID: -2570497652455463907
+      spriteID: 1c1477f5b0bbc47f691320dc56616b4d
+      internalID: -325056163
       vertices: []
       indices: 
       edges: []
@@ -139,19 +139,19 @@ TextureImporter:
       name: "\U0001F47F_1"
       rect:
         serializedVersion: 2
-        x: 271
-        y: 543
-        width: 226
-        height: 225
+        x: 256
+        y: 512
+        width: 256
+        height: 256
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: fce65ed189a38ecd0800000000000000
-      internalID: -2528706765757518129
+      spriteID: 3259b22689a5346adbfbc8ced5b37750
+      internalID: 2117077195
       vertices: []
       indices: 
       edges: []
@@ -160,19 +160,19 @@ TextureImporter:
       name: "\U0001F47F_2"
       rect:
         serializedVersion: 2
-        x: 15
-        y: 287
-        width: 226
-        height: 226
+        x: 0
+        y: 256
+        width: 256
+        height: 256
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: d9b45abbf5aa69930800000000000000
-      internalID: 4149691434815277981
+      spriteID: bfc5313fd52304cc3bc75aef2ca417fc
+      internalID: 1490452983
       vertices: []
       indices: 
       edges: []
@@ -181,19 +181,19 @@ TextureImporter:
       name: "\U0001F47F_3"
       rect:
         serializedVersion: 2
-        x: 271
-        y: 287
-        width: 226
-        height: 226
+        x: 256
+        y: 256
+        width: 256
+        height: 256
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: a24bc57d0741d1940800000000000000
-      internalID: 5268389613975417898
+      spriteID: 8588fc442f8f04e7fa4765d3ec36e385
+      internalID: 646655367
       vertices: []
       indices: 
       edges: []
@@ -202,19 +202,19 @@ TextureImporter:
       name: "\U0001F47F_4"
       rect:
         serializedVersion: 2
-        x: 15
-        y: 31
-        width: 226
-        height: 226
+        x: 0
+        y: 0
+        width: 256
+        height: 256
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 65102e8705a854970800000000000000
-      internalID: 8738542730212409686
+      spriteID: c07af98117a8e4ba9a1453a9a239267a
+      internalID: 1982354314
       vertices: []
       indices: 
       edges: []
@@ -223,19 +223,19 @@ TextureImporter:
       name: "\U0001F47F_5"
       rect:
         serializedVersion: 2
-        x: 271
-        y: 31
-        width: 234
-        height: 226
+        x: 256
+        y: 0
+        width: 256
+        height: 256
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: c8da474e9e4d2c770800000000000000
-      internalID: 8629693937020611980
+      spriteID: cc241bbbe49f34876a2e928801b20523
+      internalID: -539260212
       vertices: []
       indices: 
       edges: []
@@ -243,14 +243,20 @@ TextureImporter:
     outline: []
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: 93fdca7ee3f674b8a8ef65706acd714c
     internalID: 0
     vertices: []
     indices: 
     edges: []
     weights: []
     secondaryTextures: []
-    nameFileIdTable: {}
+    nameFileIdTable:
+      "\U0001F47F_0": -325056163
+      "\U0001F47F_1": 2117077195
+      "\U0001F47F_2": 1490452983
+      "\U0001F47F_3": 646655367
+      "\U0001F47F_4": 1982354314
+      "\U0001F47F_5": -539260212
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

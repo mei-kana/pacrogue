@@ -1,4 +1,5 @@
 
+using Unity.VisualScripting;
 using UnityEngine;
 
 public class LevelManager : MonoBehaviour
@@ -41,7 +42,7 @@ public class LevelManager : MonoBehaviour
 
     public void Start()
     {
-        if (grid == null) grid = FindObjectOfType<GridMap>();
+        if (grid == null) grid = this.GetComponent<GridMap>();
         // Delete manual layout
         if (manualRoot != null)
         {
