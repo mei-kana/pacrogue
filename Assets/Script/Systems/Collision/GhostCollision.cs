@@ -17,15 +17,12 @@ public class GhostCollision : MonoBehaviour
         // ghost touched player
         if (other.CompareTag("Player"))
         {
-            // check global mode
-            // Dead or Scared/Recovering: ghost dies and returns to house
-            // Normal: player dies
+
             var mode = (GhostGlobalMode) (FindObjectOfType<Animator>()?.GetInteger("Mode") ?? 0); // fallback
             // We're not reading animator here; use global from controller instead:
             if (IsGhostKillable())
             {
                 GameManager.I?.OnGhostEaten();
-                // teleport ghost to house and set Dead
                 transform.position = ghostHouse ? ghostHouse.position : transform.position;
                 GhostController.SetGlobalMode(GhostGlobalMode.Dead);
             }

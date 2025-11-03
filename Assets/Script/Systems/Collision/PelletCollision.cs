@@ -7,6 +7,7 @@ public class PelletCollision : MonoBehaviour
 
     void OnTriggerEnter2D(Collider2D other)
     {
+        Debug.Log("OnTriggerEnter:" + other.gameObject.tag);
         if (!other.CompareTag("Player")) return;
 
         if (isPower)

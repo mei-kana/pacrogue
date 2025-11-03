@@ -67,11 +67,11 @@ public class PacStudentController : MonoBehaviour
                 _fromWorld = _toWorld;
 
                 // auto-continue if possible
-                if (CanGo(_gridPos + _dir))
-                {
-                    _toWorld = grid.GridToWorld(_gridPos + _dir);
-                    _t = 0f;
-                }
+//                if (CanGo(_gridPos + _dir))
+//                {
+ //                   _toWorld = grid.GridToWorld(_gridPos + _dir);
+ //                   _t = 0f;
+ //               }
             }
         }
 
